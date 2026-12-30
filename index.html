@@ -3,200 +3,155 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Emprende desde casa · Bienestar y Liderazgo</title>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<title>Sistema Captación 360 QR · System Polo / Movytec</title>
 <style>
-:root{--gold:#D4AF37;--champ:#F3E5AB;--sky:#38BDF8;--ivory:#F8FAFC;--soft:#E2E8F0}
 *{box-sizing:border-box;margin:0;padding:0}
-[hidden]{display:none!important}
-body{font-family:'Plus Jakarta Sans',sans-serif;color:var(--soft);line-height:1.7;min-height:100vh;
-background:radial-gradient(circle at 15% 8%,rgba(212,175,55,.18),transparent 35%),radial-gradient(circle at 90% 40%,rgba(56,189,248,.16),transparent 38%),linear-gradient(160deg,#060B14,#0D1B2A 55%,#060B14) fixed}
-.wrap{max-width:1040px;margin:auto;padding:0 20px}
-.top{display:flex;gap:10px;align-items:center;justify-content:space-between;padding:10px 16px;border-bottom:1px solid rgba(212,175,55,.25);font-size:.76rem}
-.gear{background:none;border:1px solid rgba(212,175,55,.3);color:var(--soft);border-radius:30px;padding:5px 11px;font:inherit;cursor:pointer;opacity:.7;white-space:nowrap}
-section{padding:64px 0;text-align:center}
-h1,h2,h3{font-family:'Playfair Display',serif;line-height:1.25}
-h1,h2{background:linear-gradient(120deg,var(--champ),var(--gold),var(--champ));-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:4px}
-h1{font-size:clamp(1.9rem,5.4vw,3.4rem);max-width:860px;margin:22px auto}
-h2{font-size:clamp(1.55rem,3.8vw,2.3rem);margin-bottom:28px}
-h3{color:var(--champ);font-size:1.15rem;margin:8px 0}
-.pill{display:inline-block;border:1px solid var(--gold);border-radius:40px;padding:6px 16px;font-size:.72rem;letter-spacing:1px;color:var(--champ)}
-.lead{max-width:680px;margin:0 auto 30px;font-size:1.04rem}
-.btn{display:inline-block;padding:16px 28px;border-radius:50px;font-weight:700;text-decoration:none;font-family:inherit;transition:transform .25s,box-shadow .25s;cursor:pointer}
-.btn:hover,.btn:focus-visible{transform:translateY(-3px);box-shadow:0 10px 30px rgba(212,175,55,.35)}
-.gold{background:linear-gradient(135deg,var(--champ),var(--gold));color:#0D1B2A;border:0}
-.line{border:1px solid var(--sky);color:var(--ivory);background:transparent}
-.micro{font-size:.8rem;margin-top:16px;opacity:.8}
-.card{background:rgba(13,27,42,.6);border:1px solid rgba(212,175,55,.3);border-radius:22px;padding:28px 22px;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
-.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(270px,1fr))}
-.icon{font-size:1.8rem}
-.author{max-width:760px;margin:auto;border-color:var(--gold)}
-.avatar{width:130px;height:130px;border-radius:50%;margin:0 auto 18px;border:2px solid var(--gold);display:grid;place-items:center;font:700 2.6rem 'Playfair Display',serif;color:var(--champ);background:#13263b;overflow:hidden}
-.avatar img{width:100%;height:100%;object-fit:cover}
-.avatar img{object-position:top}
-.cover{max-width:1100px;margin:auto}
-.cover img{display:block;width:100%;height:auto}
-.sign{font:700 1.6rem 'Playfair Display',serif;color:var(--champ);margin-top:16px}
-.actions{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
-footer{text-align:center;padding:36px 20px 100px;border-top:1px solid rgba(212,175,55,.25);font-size:.82rem}
-.float{position:fixed;right:18px;bottom:18px;width:56px;height:56px;padding:0;display:grid;place-items:center;font-size:1.5rem;z-index:5}
-.js .reveal{opacity:0;transform:translateY(28px);transition:opacity .8s,transform .8s}
-.js .reveal.on{opacity:1;transform:none}
-.modal{position:fixed;inset:0;background:rgba(0,0,0,.75);display:grid;place-items:center;padding:16px;z-index:10}
-.box{width:100%;max-width:420px;max-height:90vh;overflow:auto;background:#0D1B2A}
-label{display:block;font-size:.8rem;margin-top:12px}
-input{width:100%;padding:11px;border-radius:10px;border:1px solid #47607c;background:#060B14;color:var(--ivory);font:inherit;font-size:16px}
-.box .btn{width:100%;margin-top:12px;padding:12px}
-.msg{font-size:.85rem;margin-top:10px;color:var(--sky);min-height:1.4em;word-break:break-all}
-.err{color:#ff8b8b}
-@media(prefers-reduced-motion:reduce){.js .reveal{opacity:1;transform:none;transition:none}}
+body{font-family:system-ui,-apple-system,sans-serif;background:#08080a;color:#ece8de;line-height:1.65}
+main{max-width:1050px;margin:auto;padding:0 18px}
+section{padding:46px 0;border-bottom:1px solid #2a2418}
+h1,h2,h3{font-family:Georgia,serif;line-height:1.25;color:#f1dc9c}
+h1{font-size:clamp(2rem,6vw,3.3rem);margin:12px 0}h2{font-size:clamp(1.5rem,4vw,2.1rem);margin-bottom:22px}h3{margin-bottom:8px;font-size:1.15rem}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(265px,1fr))}
+.card{background:#121216;border:1px solid #4a3d1d;border-radius:18px;padding:22px}
+.btn{display:inline-block;margin:8px 6px 0 0;padding:13px 22px;border-radius:40px;border:1px solid #d4af37;background:linear-gradient(135deg,#f3e5ab,#c99f2c);color:#111;font:700 .95rem system-ui,sans-serif;text-decoration:none;cursor:pointer}
+.alt{background:transparent;color:#f3e5ab}
+ul{padding-left:20px}
+figure img{width:100%;height:420px;object-fit:contain;background:#000;border-radius:12px}
+figure a{color:#d4af37;font-size:.85rem}
+.fallback{height:420px;display:grid;place-items:center;text-align:center;border:1px dashed #d4af37;border-radius:12px;padding:20px}
+label{display:block;font-size:.85rem;margin-top:12px}
+input,select{width:100%;padding:11px;border-radius:10px;border:1px solid #5a4b25;background:#08080a;color:#fff;font-size:16px}
+#card{text-align:center;background:linear-gradient(160deg,#1b1710,#0b0b0d)}
+#qr{width:204px;min-height:204px;margin:14px auto;padding:12px;background:#fff;color:#111;border-radius:10px}
+#qr img,#qr canvas{max-width:100%}
+.note,footer{font-size:.8rem;color:#a9a397}
+.msg{color:#f3e5ab;min-height:1.6em;margin-top:8px;word-break:break-word}
+details{margin-bottom:10px}summary{cursor:pointer;color:#f1dc9c;font-weight:700}
+blockquote{border-left:3px solid #d4af37;padding-left:12px;margin:10px 0}
+footer{text-align:center;padding:30px 18px}footer select{width:auto;margin-top:10px}
+@media print{body *{visibility:hidden}#card,#card *{visibility:visible}#card{position:absolute;top:0;left:0;width:100%;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
 </style>
 </head>
 <body>
-<div class="top"><span>🇲🇽 🇺🇸 🇨🇦 Oportunidad Digital Global · Equipo de Mujeres Emprendedoras</span><button class="gear" id="open">⚙️ Config</button></div>
-
-<div class="cover"><img src="https://i.ibb.co/9HTsvFvK/Gemini-Generated-Image-40a282f194034a95.jpg" alt="Invitación a construir tu negocio digital desde casa"></div>
-
-<main class="wrap">
-<section class="reveal">
-  <span class="pill">✨ CONVOCATORIA ABIERTA · BIENESTAR Y LIDERAZGO</span>
-  <h1>Hola, hermosa 💕 Si estás viendo esto, no es casualidad</h1>
-  <p class="lead"><strong>Esto no es venta, es negocio, y ahí está la diferencia.</strong> Yo no estoy ofreciendo productos, estoy ofreciendo un negocio digital.</p>
-  <p class="lead">Estoy formando un equipo de mujeres que quieren construir su propio activo desde casa, usando su celular y sus redes sociales.</p>
-  <a class="btn gold wa" data-msg="Quiero mi videollamada">📲 Quiero mi videollamada por WhatsApp</a>
-  <p class="micro">No necesitas experiencia previa, yo te enseño · México, EE. UU. y Canadá</p>
+<main>
+<section>
+  <p>👑 Solución llave en mano para partners de Immunotec</p>
+  <h1>Sistema Captación 360 QR</h1>
+  <p>Al adquirir tu funnel de ventas con el módulo QR integrado, conectas tus redes, tus conversaciones y tus espacios físicos con un mismo destino: tu panel de ventas.</p>
+  <div class="grid" style="margin:22px 0">
+    <div class="card"><h3>Solo digital</h3><ul><li>Depende de publicaciones, mensajes y anuncios.</li><li>El contacto presencial se pierde si nadie anota tu enlace.</li><li>Presencia limitada a la pantalla.</li></ul></div>
+    <div class="card" style="border-color:#d4af37"><h3>Híbrido: digital + físico ✨</h3><ul><li>Funnel con código QR personalizado.</li><li>Tarjeta digital para imprimir o enviar por WhatsApp.</li><li>Banner visible en estéticas, spas y estudios de uñas.</li></ul></div>
+  </div>
+  <a class="btn" href="#cierre">Quiero mi sistema</a><a class="btn alt" href="#simulador">Probar el simulador</a>
 </section>
 
-<section class="reveal">
-  <h2>✨ Tu negocio digital, paso a paso</h2>
-  <p class="lead">Colaboramos con una firma internacional de nutrición y bienestar, con un sistema digital de prospección, capacitación y expansión global.</p>
+<section id="simulador">
+  <h2>Así se ve el sistema</h2>
   <div class="grid">
-    <article class="card"><div class="icon">📲</div><h3>Negocio desde casa</h3><p>Construye tu propio activo usando tu celular y tus redes sociales.</p></article>
-    <article class="card"><div class="icon">👑</div><h3>Tus horarios</h3><p>Organiza tus tiempos según tus prioridades.</p></article>
-    <article class="card"><div class="icon">🌸</div><h3>Capacitación paso a paso</h3><p>No necesitas experiencia previa: yo te enseño y te acompaño.</p></article>
-    <article class="card"><div class="icon">✨</div><h3>Prospección digital</h3><p>Un sistema para conectar con personas a través de tus redes.</p></article>
-    <article class="card"><div class="icon">💎</div><h3>Expansión global</h3><p>Construye equipos y comunidades con alcance internacional.</p></article>
-    <article class="card"><div class="icon">💕</div><h3>Liderazgo</h3><p>Desarrolla tu confianza y aprende a guiar a tu propio equipo.</p></article>
+    <figure class="card"><h3>Tarjeta Digital con QR</h3><img src="https://i.ibb.co/jkdKXSrN/Whats-App-Image-2026-12-30-at-15-12-55-2.jpg" alt="Tarjeta digital con QR"><a href="https://ibb.co/HT0v8jHS" target="_blank" rel="noopener">Ver imagen original</a></figure>
+    <figure class="card"><h3>Banner Vertical Impreso</h3><img src="https://i.ibb.co/Q3B0WdPD/Whats-App-Image-2026-12-30-at-15-12-55.jpg" alt="Banner vertical impreso"><a href="https://imgbb.com/" target="_blank" rel="noopener">Ver alojamiento</a></figure>
+    <figure class="card"><h3>Banner en Estética</h3><img src="https://i.ibb.co/ccGtrBHr/Whats-App-Image-2026-12-30-at-15-18-17.jpg" alt="Banner en estética captando hacia el funnel"><a href="https://ibb.co/fYhtxg5x" target="_blank" rel="noopener">Ver imagen original</a></figure>
   </div>
 </section>
 
-<section class="reveal">
-  <div class="card author">
-    <div class="avatar"></div>
-    <p class="lead">No necesitas experiencia previa, yo te enseño. Recuerda que los resultados dependen de tu actividad, liderazgo y constancia.</p>
-    <p>👑🌸 Soy</p>
-    <p class="sign d-name"></p><p class="d-role"></p>
-    <p class="micro"><em>Los resultados económicos dependen del esfuerzo, ventas, actividad y constancia individual.</em></p>
+<section>
+  <h2>Prueba tu versión</h2>
+  <div class="grid">
+    <div class="card">
+      <label>Tu nombre<input id="name" placeholder="Nombre y apellido"></label>
+      <label>Enlace de tu funnel<input id="url" type="url" placeholder="https://tusitio.github.io/funnel"></label>
+      <label>País<select class="country"><option value="52">🇲🇽 México</option><option value="1">🇺🇸 Estados Unidos</option><option value="1-CA">🇨🇦 Canadá</option></select></label>
+      <label>Tu WhatsApp (10 dígitos)<input id="tel" inputmode="numeric" placeholder="10 dígitos"></label>
+      <button class="btn" id="make">Generar vista previa</button>
+      <button class="btn alt" id="script">Copiar guion de WhatsApp</button>
+      <button class="btn alt" id="print">Imprimir / guardar PDF</button>
+      <p class="msg" id="msg" aria-live="polite"></p>
+    </div>
+    <div class="card" id="card">
+      <p>✨ Bienestar y emprendimiento</p>
+      <h3 id="p-name">Tu nombre</h3>
+      <div id="qr">Aquí aparecerá tu QR</div>
+      <p>Escanea y conoce la propuesta</p>
+      <p id="p-tel"></p>
+      <p class="note">Distribuidor independiente</p>
+    </div>
   </div>
 </section>
 
-<section class="reveal">
-  <h2>Agendemos una breve videollamada para mostrarte cómo empezar</h2>
-  <p class="lead">Soy <span class="d-name"></span> 👑🌸 Escríbeme por WhatsApp al <span class="d-tel"></span>.</p>
-  <div class="actions">
-    <a class="btn gold wa" data-msg="Sí, quiero agendar mi videollamada">👑 Sí, quiero agendar mi videollamada</a>
-    <a class="btn line wa" data-msg="Tengo dudas sobre la oportunidad">💬 Tengo dudas, escríbeme por WhatsApp</a>
+<section>
+  <h2>3 formas de usarlo</h2>
+  <div class="grid">
+    <article class="card"><h3>📲 Tarjeta por WhatsApp</h3><p>Cada vez que conozcas a alguien y te dé permiso de escribirle, envía tu tarjeta.</p><blockquote>“¡Qué gusto conocerte! Te dejo mi tarjeta. Escanea el QR desde otra pantalla o abre mi enlace y me dices qué te pareció.”</blockquote><p class="note">Quien la recibe en su celular no puede escanear su propia pantalla: manda también el enlace.</p></article>
+    <article class="card"><h3>💬 Conversación presencial</h3><p>Apertura corta y sin presión:</p><blockquote>“Estoy creciendo un negocio de bienestar. ¿Te gustaría ver de qué trata? Escanea aquí cuando quieras.”</blockquote><p>Seguimiento al día siguiente:</p><blockquote>“¿Pudiste verlo? Si tienes dudas, con gusto te las resuelvo. Si no es para ti, no pasa nada.”</blockquote></article>
+    <article class="card"><h3>💅 Banner en estéticas y spas</h3><p>Propón a la dueña un beneficio mutuo por el espacio:</p><ul><li>Menciona su local en tus redes para atraerle clientas.</li><li>Comparte promociones cruzadas.</li><li>Acuerden una prueba de 30 días y revisen resultados.</li></ul><blockquote>“¿Me permites colocar mi banner un mes? A cambio recomiendo tu estética en mis redes y con mis contactos.”</blockquote></article>
   </div>
+</section>
+
+<section>
+  <h2>Qué se te entrega</h2>
+  <div class="grid">
+    <div class="card"><h3>1. Funnel de ventas</h3><p>Tu página con nombre y botones a tu WhatsApp.</p></div>
+    <div class="card"><h3>2. Código QR</h3><p>Personalizado y vinculado a tu panel.</p></div>
+    <div class="card"><h3>3. Tarjeta Digital</h3><p>Lista para guardar, imprimir o enviar.</p></div>
+    <div class="card"><h3>4. Arte de Banner Vertical</h3><p>Diseño para imprenta. La impresión se paga aparte, estimada entre $300 y $500 MXN.</p></div>
+  </div>
+  <h2 style="margin-top:36px">Preguntas frecuentes</h2>
+  <details class="card"><summary>¿El banner impreso está incluido?</summary><p>Se entrega el arte. La impresión se cotiza con tu imprenta; el rango de $300 a $500 MXN es estimado.</p></details>
+  <details class="card"><summary>¿Puedo cambiar el destino del QR?</summary><p>El QR de este simulador es fijo. Para cambiar el destino sin reimprimir se necesita un enlace redirigible; confírmalo al contratar.</p></details>
+  <details class="card"><summary>¿Garantiza ventas o socios?</summary><p>No. Es una herramienta de captación; los resultados dependen de tu actividad, seguimiento y constancia.</p></details>
+  <details class="card"><summary>¿Cuánto cuesta?</summary><p>Escríbenos por WhatsApp para recibir tu cotización.</p></details>
+</section>
+
+<section id="cierre" style="text-align:center">
+  <h2>Activa tu Captación 360</h2>
+  <p><strong>Alberto Torres</strong><br>System Polo / Movytec<br>WhatsApp: 221 428 2564</p>
+  <a class="btn" href="https://wa.me/5212214282564?text=Hola%20Alberto%2C%20quiero%20informes%20del%20Sistema%20Captaci%C3%B3n%20360%20QR" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+  <button class="btn alt" id="copynum">Copiar número</button>
+  <p class="msg" id="msg2" aria-live="polite"></p>
 </section>
 </main>
-
 <footer>
-  <p>© 2026 <span class="d-name"></span> · Emprendimiento Digital y Bienestar</p>
-  <p>WhatsApp: <span class="d-tel"></span></p>
-  <p>Distribución independiente. Los ingresos dependen de las ventas, la actividad y los resultados de cada persona y su equipo; no están garantizados.</p>
+  System Polo / Movytec · Servicio independiente, no es un producto oficial de Immunotec.<br>
+  <select class="country" aria-label="País"><option value="52">🇲🇽 México</option><option value="1">🇺🇸 Estados Unidos</option><option value="1-CA">🇨🇦 Canadá</option></select>
 </footer>
-<a class="btn gold float wa" data-msg="Quiero más información" aria-label="Escribir por WhatsApp">💬</a>
-
-<div class="modal" id="modal" hidden>
-  <div class="card box" role="dialog" aria-modal="true" aria-label="Configuración de partner">
-    <div id="lock">
-      <h3>👑 Acceso para Partners</h3>
-      <label>Contraseña<input type="password" id="pass"></label>
-      <button class="btn gold" id="enter">Entrar</button>
-    </div>
-    <div id="panel" hidden>
-      <h3>✨ Personaliza tu página</h3>
-      <label>Nombre de la Partner / Líder<input id="f-name"></label>
-      <label>Rango, título o firma<input id="f-role"></label>
-      <label>WhatsApp (10 dígitos o con lada de país)<input id="f-tel" inputmode="tel"></label>
-      <label>Enlace de foto de perfil (opcional)<input id="f-photo" type="url"></label>
-      <button class="btn gold" id="save">Guardar y Aplicar Cambios</button>
-      <button class="btn line" id="copy">Copiar enlace personalizado</button>
-      <button class="btn line" id="reset">Restablecer Valores</button>
-    </div>
-    <p class="msg" id="msg" aria-live="polite"></p>
-    <button class="btn line" id="close">Cerrar</button>
-  </div>
-</div>
-
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
 <script>
-const DEF={name:'Raquel Goujon',role:'Consultora Independiente | Mentora de Emprendimiento Digital',tel:'8123500033',photo:''};
-const KEY='partnerConfigRG', $=id=>document.getElementById(id), all=s=>document.querySelectorAll(s);
-let data={...DEF};
-try{Object.assign(data,JSON.parse(localStorage.getItem(KEY))||{})}catch(e){}
-const q=new URLSearchParams(location.search), digits=t=>t.replace(/\D/g,'');
-const qn=(q.get('n')||'').trim().slice(0,60), qt=digits(q.get('tel')||'');
-if(qn&&qn!==data.name){data.name=qn;data.photo='';data.role=DEF.role}
-if(qt.length>=10&&qt.length<=15)data.tel=qt;
-
-function render(){
-  const d=digits(data.tel), full=d.length===10?'52'+d:d;
-  all('.d-name').forEach(e=>e.textContent=data.name);
-  all('.d-role').forEach(e=>e.textContent=data.role);
-  all('.d-tel').forEach(e=>e.textContent=data.tel);
-  all('.wa').forEach(a=>{
-    a.href='https://wa.me/'+full+'?text='+encodeURIComponent('¡Hola, '+data.name+'! 💕 '+a.dataset.msg+'.');
-    a.target='_blank';a.rel='noopener';
-  });
-  const initials=data.name.split(/\s+/).slice(0,2).map(w=>w[0]).join('').toUpperCase();
-  all('.avatar').forEach(av=>{
-    av.textContent=initials;
-    if(/^https?:\/\//i.test(data.photo)){
-      const img=new Image();img.alt=data.name;
-      img.onload=()=>av.replaceChildren(img);img.src=data.photo;
-    }
-  });
-}
-function fill(){for(const k in DEF)$('f-'+k).value=data[k]}
-function say(t,err){$('msg').textContent=t;$('msg').classList.toggle('err',!!err)}
+function $(id){return document.getElementById(id)}
+var selects=document.querySelectorAll('.country');
+selects.forEach(function(s){s.onchange=function(){selects.forEach(function(o){o.value=s.value})}});
+document.querySelectorAll('figure img').forEach(function(img){
+  function fail(){var d=document.createElement('div');d.className='fallback';d.textContent=img.alt+': la imagen no cargó. Usa el enlace de abajo.';img.replaceWith(d)}
+  img.onerror=fail;
+  if(img.complete&&!img.naturalWidth)fail();
+});
 function read(){
-  const n={};for(const k in DEF)n[k]=$('f-'+k).value.trim();
-  const len=digits(n.tel).length;
-  if(!n.name||len<10||len>15){say('Escribe un nombre y un WhatsApp de 10 a 15 dígitos.',true);return null}
-  n.role=n.role||DEF.role;n.tel=digits(n.tel);return n;
+  var n=$('name').value.trim(),u=$('url').value.trim(),t=$('tel').value.replace(/\D/g,'');
+  if(!n||!/^https?:\/\/\S+\.\S+/i.test(u)||t.length!==10){$('msg').textContent='Completa tu nombre, un enlace que empiece con https:// y 10 dígitos.';return null}
+  return {n:n,u:u,t:t,code:parseInt(selects[0].value,10)};
 }
-function cleanUrl(){history.replaceState(null,'',location.pathname)}
-
-$('open').onclick=()=>{$('modal').hidden=false;$('lock').hidden=false;$('panel').hidden=true;$('pass').value='';say('');$('pass').focus()};
-$('close').onclick=()=>$('modal').hidden=true;
-document.addEventListener('keydown',e=>{if(e.key==='Escape')$('modal').hidden=true});
-$('enter').onclick=()=>{
-  if($('pass').value!=='@Europe26')return say('Contraseña incorrecta. Inténtalo de nuevo.',true);
-  $('lock').hidden=true;$('panel').hidden=false;say('');fill();
-};
-$('pass').onkeydown=e=>{if(e.key==='Enter')$('enter').click()};
-$('save').onclick=()=>{
-  const n=read();if(!n)return;data=n;render();cleanUrl();
-  try{localStorage.setItem(KEY,JSON.stringify(n));say('✨ Cambios guardados en este navegador.')}
-  catch(e){say('Se aplicaron, pero este navegador no permite guardarlos.',true)}
-};
-$('reset').onclick=()=>{
-  try{localStorage.removeItem(KEY)}catch(e){}
-  data={...DEF};cleanUrl();render();fill();say('Valores originales restablecidos.');
-};
-$('copy').onclick=async()=>{
-  const n=read();if(!n)return;
-  const link=location.origin+location.pathname+'?'+new URLSearchParams({n:n.name,tel:n.tel});
-  try{await navigator.clipboard.writeText(link);say('Enlace copiado: '+link)}
-  catch(e){say('Copia este enlace: '+link)}
-};
-
-render();
-if('IntersectionObserver' in window){
-  document.documentElement.classList.add('js');
-  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}));
-  all('.reveal').forEach(s=>io.observe(s));
+function make(){
+  var d=read();if(!d)return false;
+  $('p-name').textContent=d.n;
+  $('p-tel').textContent='WhatsApp: +'+d.code+' '+d.t;
+  $('qr').textContent='';
+  if(!window.QRCode){$('qr').textContent='No se pudo cargar el generador de QR. Revisa tu conexión.';return false}
+  try{new QRCode($('qr'),{text:d.u,width:180,height:180,correctLevel:QRCode.CorrectLevel.M})}
+  catch(e){$('qr').textContent='El enlace es demasiado largo para el QR.';return false}
+  $('msg').textContent='Vista previa lista. Escanea el QR para probarlo.';
+  return true;
 }
+function copy(text,out){
+  function manual(){out.textContent='Copia manualmente: '+text}
+  if(!navigator.clipboard)return manual();
+  navigator.clipboard.writeText(text).then(function(){out.textContent='Copiado ✨'},manual);
+}
+$('make').onclick=make;
+$('print').onclick=function(){if(make())setTimeout(function(){window.print()},300)};
+$('script').onclick=function(){
+  var d=read();if(!d)return;
+  copy('¡Hola! 💕 Soy '+d.n+'. Quiero compartirte una propuesta de bienestar y emprendimiento. Conócela aquí: '+d.u+' Si te interesa, escríbeme: https://wa.me/'+d.code+d.t,$('msg'));
+};
+$('copynum').onclick=function(){copy('221 428 2564',$('msg2'))};
 </script>
 </body>
 </html>
