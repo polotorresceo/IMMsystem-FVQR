@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sistema Captación 360 QR · System Polo / Movytec</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,-apple-system,sans-serif;background:#08080a;color:#ece8de;line-height:1.65}
+main{max-width:1050px;margin:auto;padding:0 18px}
+section{padding:46px 0;border-bottom:1px solid #2a2418}
+h1,h2,h3{font-family:Georgia,serif;line-height:1.25;color:#f1dc9c}
+h1{font-size:clamp(2rem,6vw,3.3rem);margin:12px 0}h2{font-size:clamp(1.5rem,4vw,2.1rem);margin-bottom:22px}h3{margin-bottom:8px;font-size:1.15rem}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(265px,1fr))}
+.card{background:#121216;border:1px solid #4a3d1d;border-radius:18px;padding:22px}
+.btn{display:inline-block;margin:8px 6px 0 0;padding:13px 22px;border-radius:40px;border:1px solid #d4af37;background:linear-gradient(135deg,#f3e5ab,#c99f2c);color:#111;font:700 .95rem system-ui,sans-serif;text-decoration:none;cursor:pointer}
+.alt{background:transparent;color:#f3e5ab}
+ul{padding-left:20px}
+figure img{width:100%;height:420px;object-fit:contain;background:#000;border-radius:12px}
+figure a{color:#d4af37;font-size:.85rem}
+.fallback{height:420px;display:grid;place-items:center;text-align:center;border:1px dashed #d4af37;border-radius:12px;padding:20px}
+label{display:block;font-size:.85rem;margin-top:12px}
+input,select{width:100%;padding:11px;border-radius:10px;border:1px solid #5a4b25;background:#08080a;color:#fff;font-size:16px}
+#card{text-align:center;background:linear-gradient(160deg,#1b1710,#0b0b0d)}
+#qr{width:204px;min-height:204px;margin:14px auto;padding:12px;background:#fff;color:#111;border-radius:10px}
+#qr img,#qr canvas{max-width:100%}
+.note,footer{font-size:.8rem;color:#a9a397}
+.msg{color:#f3e5ab;min-height:1.6em;margin-top:8px;word-break:break-word}
+details{margin-bottom:10px}summary{cursor:pointer;color:#f1dc9c;font-weight:700}
+blockquote{border-left:3px solid #d4af37;padding-left:12px;margin:10px 0}
+footer{text-align:center;padding:30px 18px}footer select{width:auto;margin-top:10px}
+@media print{body *{visibility:hidden}#card,#card *{visibility:visible}#card{position:absolute;top:0;left:0;width:100%;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style>
+</head>
+<body>
+<main>
+<section>
+  <p>👑 Solución llave en mano para partners de Immunotec</p>
+  <h1>Sistema Captación 360 QR</h1>
+  <p>Al adquirir tu funnel de ventas con el módulo QR integrado, conectas tus redes, tus conversaciones y tus espacios físicos con un mismo destino: tu panel de ventas.</p>
+  <div class="grid" style="margin:22px 0">
+    <div class="card"><h3>Solo digital</h3><ul><li>Depende de publicaciones, mensajes y anuncios.</li><li>El contacto presencial se pierde si nadie anota tu enlace.</li><li>Presencia limitada a la pantalla.</li></ul></div>
+    <div class="card" style="border-color:#d4af37"><h3>Híbrido: digital + físico ✨</h3><ul><li>Funnel con código QR personalizado.</li><li>Tarjeta digital para imprimir o enviar por WhatsApp.</li><li>Banner visible en estéticas, spas y estudios de uñas.</li></ul></div>
+  </div>
+  <a class="btn" href="#cierre">Quiero mi sistema</a><a class="btn alt" href="#simulador">Probar el simulador</a>
+</section>
+
+<section id="simulador">
+  <h2>Así se ve el sistema</h2>
+  <div class="grid">
+    <figure class="card"><h3>Tarjeta Digital con QR</h3><img src="https://i.ibb.co/jkdKXSrN/Whats-App-Image-2026-12-30-at-15-12-55-2.jpg" alt="Tarjeta digital con QR"><a href="https://ibb.co/HT0v8jHS" target="_blank" rel="noopener">Ver imagen original</a></figure>
+    <figure class="card"><h3>Banner Vertical Impreso</h3><img src="https://i.ibb.co/Q3B0WdPD/Whats-App-Image-2026-12-30-at-15-12-55.jpg" alt="Banner vertical impreso"><a href="https://imgbb.com/" target="_blank" rel="noopener">Ver alojamiento</a></figure>
+    <figure class="card"><h3>Banner en Estética</h3><img src="https://i.ibb.co/ccGtrBHr/Whats-App-Image-2026-12-30-at-15-18-17.jpg" alt="Banner en estética captando hacia el funnel"><a href="https://ibb.co/fYhtxg5x" target="_blank" rel="noopener">Ver imagen original</a></figure>
+  </div>
+</section>
+
+<section>
+  <h2>Prueba tu versión</h2>
+  <div class="grid">
+    <div class="card">
+      <label>Tu nombre<input id="name" placeholder="Nombre y apellido"></label>
+      <label>Enlace de tu funnel<input id="url" type="url" placeholder="https://tusitio.github.io/funnel"></label>
+      <label>País<select class="country"><option value="52">🇲🇽 México</option><option value="1">🇺🇸 Estados Unidos</option><option value="1-CA">🇨🇦 Canadá</option></select></label>
+      <label>Tu WhatsApp (10 dígitos)<input id="tel" inputmode="numeric" placeholder="10 dígitos"></label>
+      <button class="btn" id="make">Generar vista previa</button>
+      <button class="btn alt" id="script">Copiar guion de WhatsApp</button>
+      <button class="btn alt" id="print">Imprimir / guardar PDF</button>
+      <p class="msg" id="msg" aria-live="polite"></p>
+    </div>
+    <div class="card" id="card">
+      <p>✨ Bienestar y emprendimiento</p>
+      <h3 id="p-name">Tu nombre</h3>
+      <div id="qr">Aquí aparecerá tu QR</div>
+      <p>Escanea y conoce la propuesta</p>
+      <p id="p-tel"></p>
+      <p class="note">Distribuidor independiente</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>3 formas de usarlo</h2>
+  <div class="grid">
+    <article class="card"><h3>📲 Tarjeta por WhatsApp</h3><p>Cada vez que conozcas a alguien y te dé permiso de escribirle, envía tu tarjeta.</p><blockquote>“¡Qué gusto conocerte! Te dejo mi tarjeta. Escanea el QR desde otra pantalla o abre mi enlace y me dices qué te pareció.”</blockquote><p class="note">Quien la recibe en su celular no puede escanear su propia pantalla: manda también el enlace.</p></article>
+    <article class="card"><h3>💬 Conversación presencial</h3><p>Apertura corta y sin presión:</p><blockquote>“Estoy creciendo un negocio de bienestar. ¿Te gustaría ver de qué trata? Escanea aquí cuando quieras.”</blockquote><p>Seguimiento al día siguiente:</p><blockquote>“¿Pudiste verlo? Si tienes dudas, con gusto te las resuelvo. Si no es para ti, no pasa nada.”</blockquote></article>
+    <article class="card"><h3>💅 Banner en estéticas y spas</h3><p>Propón a la dueña un beneficio mutuo por el espacio:</p><ul><li>Menciona su local en tus redes para atraerle clientas.</li><li>Comparte promociones cruzadas.</li><li>Acuerden una prueba de 30 días y revisen resultados.</li></ul><blockquote>“¿Me permites colocar mi banner un mes? A cambio recomiendo tu estética en mis redes y con mis contactos.”</blockquote></article>
+  </div>
+</section>
+
+<section>
+  <h2>Qué se te entrega</h2>
+  <div class="grid">
+    <div class="card"><h3>1. Funnel de ventas</h3><p>Tu página con nombre y botones a tu WhatsApp.</p></div>
+    <div class="card"><h3>2. Código QR</h3><p>Personalizado y vinculado a tu panel.</p></div>
+    <div class="card"><h3>3. Tarjeta Digital</h3><p>Lista para guardar, imprimir o enviar.</p></div>
+    <div class="card"><h3>4. Arte de Banner Vertical</h3><p>Diseño para imprenta. La impresión se paga aparte, estimada entre $300 y $500 MXN.</p></div>
+  </div>
+  <h2 style="margin-top:36px">Preguntas frecuentes</h2>
+  <details class="card"><summary>¿El banner impreso está incluido?</summary><p>Se entrega el arte. La impresión se cotiza con tu imprenta; el rango de $300 a $500 MXN es estimado.</p></details>
+  <details class="card"><summary>¿Puedo cambiar el destino del QR?</summary><p>El QR de este simulador es fijo. Para cambiar el destino sin reimprimir se necesita un enlace redirigible; confírmalo al contratar.</p></details>
+  <details class="card"><summary>¿Garantiza ventas o socios?</summary><p>No. Es una herramienta de captación; los resultados dependen de tu actividad, seguimiento y constancia.</p></details>
+  <details class="card"><summary>¿Cuánto cuesta?</summary><p>Escríbenos por WhatsApp para recibir tu cotización.</p></details>
+</section>
+
+<section id="cierre" style="text-align:center">
+  <h2>Activa tu Captación 360</h2>
+  <p><strong>Alberto Torres</strong><br>System Polo / Movytec<br>WhatsApp: 221 428 2564</p>
+  <a class="btn" href="https://wa.me/5212214282564?text=Hola%20Alberto%2C%20quiero%20informes%20del%20Sistema%20Captaci%C3%B3n%20360%20QR" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+  <button class="btn alt" id="copynum">Copiar número</button>
+  <p class="msg" id="msg2" aria-live="polite"></p>
+</section>
+</main>
+<footer>
+  System Polo / Movytec · Servicio independiente, no es un producto oficial de Immunotec.<br>
+  <select class="country" aria-label="País"><option value="52">🇲🇽 México</option><option value="1">🇺🇸 Estados Unidos</option><option value="1-CA">🇨🇦 Canadá</option></select>
+</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script>
+function $(id){return document.getElementById(id)}
+var selects=document.querySelectorAll('.country');
+selects.forEach(function(s){s.onchange=function(){selects.forEach(function(o){o.value=s.value})}});
+document.querySelectorAll('figure img').forEach(function(img){
+  function fail(){var d=document.createElement('div');d.className='fallback';d.textContent=img.alt+': la imagen no cargó. Usa el enlace de abajo.';img.replaceWith(d)}
+  img.onerror=fail;
+  if(img.complete&&!img.naturalWidth)fail();
+});
+function read(){
+  var n=$('name').value.trim(),u=$('url').value.trim(),t=$('tel').value.replace(/\D/g,'');
+  if(!n||!/^https?:\/\/\S+\.\S+/i.test(u)||t.length!==10){$('msg').textContent='Completa tu nombre, un enlace que empiece con https:// y 10 dígitos.';return null}
+  return {n:n,u:u,t:t,code:parseInt(selects[0].value,10)};
+}
+function make(){
+  var d=read();if(!d)return false;
+  $('p-name').textContent=d.n;
+  $('p-tel').textContent='WhatsApp: +'+d.code+' '+d.t;
+  $('qr').textContent='';
+  if(!window.QRCode){$('qr').textContent='No se pudo cargar el generador de QR. Revisa tu conexión.';return false}
+  try{new QRCode($('qr'),{text:d.u,width:180,height:180,correctLevel:QRCode.CorrectLevel.M})}
+  catch(e){$('qr').textContent='El enlace es demasiado largo para el QR.';return false}
+  $('msg').textContent='Vista previa lista. Escanea el QR para probarlo.';
+  return true;
+}
+function copy(text,out){
+  function manual(){out.textContent='Copia manualmente: '+text}
+  if(!navigator.clipboard)return manual();
+  navigator.clipboard.writeText(text).then(function(){out.textContent='Copiado ✨'},manual);
+}
+$('make').onclick=make;
+$('print').onclick=function(){if(make())setTimeout(function(){window.print()},300)};
+$('script').onclick=function(){
+  var d=read();if(!d)return;
+  copy('¡Hola! 💕 Soy '+d.n+'. Quiero compartirte una propuesta de bienestar y emprendimiento. Conócela aquí: '+d.u+' Si te interesa, escríbeme: https://wa.me/'+d.code+d.t,$('msg'));
+};
+$('copynum').onclick=function(){copy('221 428 2564',$('msg2'))};
+</script>
+</body>
+</html>
